@@ -1,48 +1,20 @@
 {
- "updatedAt": "2026-11-29T01:44:42.901Z",
+ "updatedAt": "2026-11-30T02:18:40.747Z",
  "stores": [
   {
    "id": "tomods-44",
    "name": "トモズ 赤坂店",
    "url": "https://shop.tomods.jp/detail/44/notice/",
-   "count": 25
+   "count": 20
   }
  ],
  "deals": [
   {
    "store": "tomods-44",
    "storeName": "トモズ 赤坂店",
-   "date": "2026-11-27",
-   "title": "全品10倍&対象商品最大60倍 超ポイント祭り",
-   "url": "https://shop.tomods.jp/detail/44/notice/2021420/"
-  },
-  {
-   "store": "tomods-44",
-   "storeName": "トモズ 赤坂店",
-   "date": "2026-11-27",
-   "title": "STポイント 超ポイント祭り",
-   "url": "https://shop.tomods.jp/detail/44/notice/1974542/"
-  },
-  {
-   "store": "tomods-44",
-   "storeName": "トモズ 赤坂店",
-   "date": "2026-11-28",
-   "title": "全品10倍&対象商品最大60倍 超ポイント祭り",
-   "url": "https://shop.tomods.jp/detail/44/notice/2021420/"
-  },
-  {
-   "store": "tomods-44",
-   "storeName": "トモズ 赤坂店",
    "date": "2026-11-28",
    "title": "STポイント 超ポイント祭り",
    "url": "https://shop.tomods.jp/detail/44/notice/1974542/"
-  },
-  {
-   "store": "tomods-44",
-   "storeName": "トモズ 赤坂店",
-   "date": "2026-11-29",
-   "title": "全品10倍&対象商品最大60倍 超ポイント祭り",
-   "url": "https://shop.tomods.jp/detail/44/notice/2021420/"
   },
   {
    "store": "tomods-44",
